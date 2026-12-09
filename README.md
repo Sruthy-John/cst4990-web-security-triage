@@ -20,7 +20,7 @@ Requires Python 3.8 or later. The script uses only the standard library, so no p
 The included Python script groups and deduplicates saved normalized findings. The sample data is synthetic. The historical results below describe the wider dissertation framework.
 
 ```bash
-python3 fresh_correlation.py --input-json examples/normalized_findings.json --output-dir output --target-name "Sample app" --timestamp demo
+python3 fresh_correlation.py --input-json normalized_findings.json --output-dir output --target-name "Sample app" --timestamp demo
 ```
 
 Expected result: 3 input records, 1 duplicate removed, and 2 retained records. The script writes CSV and JSON reports and a CSV group summary.
@@ -57,15 +57,15 @@ Final finding records include scanner alerts, service observations, and manual e
 
 ## Demo screenshots
 
-![OWASP ZAP standalone baseline report showing alert types, risk levels, and counts](screenshots/zap-baseline-alert-types.webp)
+![OWASP ZAP standalone baseline report showing alert types, risk levels, and counts](zap-baseline-alert-types.webp)
 
 The illustrated ZAP report is baseline scanner evidence. The fresh framework run totals and reduction rates are documented in the results table above.
 
-![Dissertation evaluation showing all 12 ranked records and a top risk score of 3.8](screenshots/dissertation-ranked-findings.png)
+![Dissertation evaluation showing all 12 ranked records and a top risk score of 3.8](dissertation-ranked-findings.png)
 
 This terminal preview shows the **12-record dissertation evaluation**. The highest ranked finding scored **3.8 out of 4**.
 
-![Step 14 evaluation summary showing 715 input records, 214 records consolidated or removed, and 501 final findings](screenshots/final-evaluation-summary.webp)
+![Step 14 evaluation summary showing 715 input records, 214 records consolidated or removed, and 501 final findings](final-evaluation-summary.webp)
 
 The Step 14 summary reports 118 DVWA input records and 597 Juice Shop input records, for 715 total. It reports 214 records consolidated or removed after grouping and deduplication (29.93%, displayed as approximately 29.9%) and 501 final records.
 
@@ -74,7 +74,7 @@ The Step 14 summary reports 118 DVWA input records and 597 Juice Shop input reco
 | Path | Purpose |
 | --- | --- |
 | `fresh_correlation.py` | Correlation and exact-duplicate removal for normalized findings |
-| `examples/normalized_findings.json` | Synthetic sample input |
-| `screenshots/` | Evidence images used in this README |
+| `normalized_findings.json` | Synthetic sample input |
+| `*.png`, `*.webp` | Evidence images used in this README |
 
 All testing was performed on intentionally vulnerable applications in an isolated lab.
