@@ -1,0 +1,20 @@
+[
+  {
+    "target_name": "Sample app",
+    "source": "Example export",
+    "vulnerability_name": "Missing security header",
+    "location": "https://example.invalid/"
+  },
+  {
+    "target_name": "Sample app",
+    "source": "Example export",
+    "vulnerability_name": "Missing security header",
+    "location": "https://example.invalid/"
+  },
+  {
+    "target_name": "Sample app",
+    "source": "Example export",
+    "vulnerability_name": "Missing cache header",
+    "location": "https://example.invalid/"
+  }
+]
